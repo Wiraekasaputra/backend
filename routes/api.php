@@ -15,13 +15,13 @@ use App\Http\Controllers\API\DashboardController;
 Route::post('/login', [AuthController::class, 'login']);
 
 // Public data (untuk halaman publik)
-Route::get('/warga-publik', [WargaController::class, 'publicIndex']);
-Route::get('/gallery-publik', [GalleryController::class, 'publicIndex']);
-Route::get('/inventaris-publik', [InventarisController::class, 'publicIndex']);
-Route::get('/acara-publik', [AcaraController::class, 'publicIndex']);
-Route::get('/keuangan-publik', [KeuanganController::class, 'publicIndex']);
+Route::get('/warga-publik', [WargaController::class, 'Index']);
+Route::get('/gallery-publik', [GalleryController::class, 'Index']);
+Route::get('/inventaris-publik', [InventarisController::class, 'Index']);
+Route::get('/acara-publik', [AcaraController::class, 'Index']);
+Route::get('/keuangan-publik', [KeuanganController::class, 'Index']);
 Route::get('/keuangan-summary-publik', [KeuanganController::class, 'publicSummary']);
-Route::get('/berita-publik', [BeritaController::class, 'publicIndex']);
+Route::get('/berita-publik', [BeritaController::class, 'Index']);
 
 
 // Protected routes
