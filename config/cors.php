@@ -5,9 +5,9 @@ return [
 
     'allowed_methods' => ['*'],
 
-    'allowed_origins' => ['*'],
+    'allowed_origins' => ['https://frontend-two-rose-42.vercel.app/'],
 
     'allowed_headers' => ['*'],
 
-    'supports_credentials' => false,
+    'supports_credentials' => true,
 ];
